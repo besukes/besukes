@@ -32,6 +32,10 @@ Software Engineer @ UMINHO .
   This project was also made for LI2 class.
   <br>
   
+[**Worms alike Game**](https://github.com/besukes/worms-li1)<br>
+  Worms inspired game made in Haskell in spite of LI1 programing class.
+  <br>
+  
 
 
 
